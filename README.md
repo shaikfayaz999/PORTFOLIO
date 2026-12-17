@@ -485,7 +485,7 @@ Jawaharlal Nehru Technological University Hyderabad
 - **LinkedIn:** [Shaik Fayaz](https://www.linkedin.com/in/shaik-fayaz-473961257/)
 - **InterviewBit:** [View Profile](https://www.interviewbit.com/profile/don-999_483/)
 - **Resume:** [Download Resume](assets/Shaik_Fayaz_Resume.pdf)
-
+- **LIVE DEMO:** [View Profile]([https://www.interviewbit.com/profile/don-999_483/](https://shaik-fayaz-portfolio.vercel.app?_vercel_share=HlPUZ4K7EMDIrSksmibrS59UKq52Y6k9))
 ---
 
 ### Thank you for visiting my portfolio!
