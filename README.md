@@ -4,11 +4,27 @@
 
 Integrated B.Tech + M.Tech (2022–2027) | Hyderabad, India
 
-[GitHub](https://github.com/shaikfayaz999) • [LinkedIn](https://www.linkedin.com/in/shaik-fayaz-473961257/) • [InterviewBit](https://www.interviewbit.com/profile/don-999_483/) • [Resume](assets/Shaik_Fayaz_Resume.pdf)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Website-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://shaik-fayaz-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/shaikfayaz999)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shaik-fayaz-473961257/)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-E53935?style=for-the-badge&logo=adobeacrobatreader)](assets/Shaik_Fayaz_Resume.pdf)
 
 ---
 
-## About Me
+## 🌐 Live Demo
+
+**Portfolio Website:** https://shaik-fayaz-portfolio.vercel.app/
+
+The portfolio is publicly deployed on Vercel and accessible from desktop, tablet, and mobile devices without requiring authentication.
+
+- **Hosting Platform:** Vercel
+- **Deployment:** Production
+- **Accessibility:** Public
+- **Source Code:** [GitHub Repository](https://github.com/shaikfayaz999/PORTFOLIO)
+
+---
+
+## 👨‍💻 About Me
 
 I am Shaik Fayaz, a Computer Science and Engineering student pursuing a five-year Integrated B.Tech and M.Tech (IDP) program at Jawaharlal Nehru Technological University Hyderabad (JNTUH).
 
@@ -27,9 +43,9 @@ This portfolio showcases my technical capabilities, academic journey, project im
 
 ---
 
-## Portfolio Overview
+## 🚀 Portfolio Overview
 
-This is a modern, responsive, multi-page personal portfolio website designed to present my academic and technical journey in a professional and easily understandable format.
+This is a modern, responsive, multi-page personal portfolio website designed to present my academic and technical journey in a professional, interactive, and easily understandable format.
 
 Each project has a dedicated page containing its problem statement, objectives, solution, implementation workflow, technologies, features, results, screenshots, and relevant resources.
 
@@ -51,35 +67,37 @@ Each project has a dedicated page containing its problem statement, objectives, 
 
 ---
 
-## Projects
+## 📂 Featured Projects
 
 | No. | Project | Domain | Status |
-|-----|---------|--------|--------|
+|---|---|---|---|
 | 01 | Privacy-Preserving Edge-Based Face Recognition | Edge Computing, Computer Vision, Android | In Progress |
 | 02 | ClaimLens – Explainable AI-Powered Claim Verification | NLP, Applied AI | Completed |
 | 03 | Biometric-Based Attendance Management System | Android, Computer Vision | Completed |
 | 04 | University Management System | Web Development | Completed |
 
+[Explore All Projects](https://shaik-fayaz-portfolio.vercel.app/work.html)
+
 ---
 
-### Project 01: Privacy-Preserving Edge-Based Face Recognition
+## Project 01: Privacy-Preserving Edge-Based Face Recognition
 
 **Project Type:** Academic Dissertation  
 **Status:** In Progress
 
-#### Overview
+### Overview
 
 A privacy-preserving face recognition system designed to perform biometric processing directly on Android devices, reducing the need to transmit sensitive biometric information to remote servers.
 
-#### Problem Statement
+### Problem Statement
 
 Conventional cloud-based facial recognition systems may introduce privacy concerns, network dependency, and communication latency when processing sensitive biometric data.
 
-#### Proposed Solution
+### Proposed Solution
 
 Perform facial recognition directly on the edge device, encrypt biometric embeddings before storage, and synchronize encrypted records when network connectivity becomes available.
 
-#### Key Features
+### Key Features
 
 - On-device facial detection and recognition
 - FaceNet-based 128-dimensional facial embeddings
@@ -90,7 +108,7 @@ Perform facial recognition directly on the edge device, encrypt biometric embedd
 - Local database storage
 - Deferred Firebase synchronization
 
-#### Implementation Workflow
+### Implementation Workflow
 
 ```text
 Camera Capture
@@ -108,7 +126,7 @@ Local Database Storage
 Secure Synchronization When Online
 ```
 
-#### Technologies Used
+### Technologies Used
 
 - Kotlin
 - Jetpack Compose
@@ -121,38 +139,38 @@ Secure Synchronization When Online
 - Room / SQLite
 - Firebase Firestore
 
-#### Current Status
+### Current Status
 
 The core implementation includes local inference, encrypted template storage, and synchronization capabilities.
 
 Formal evaluation of recognition accuracy, false acceptance rate, false rejection rate, inference latency, memory consumption, and energy efficiency is currently in progress.
 
-**Resources:**
+### Project Resources
 
-- [Detailed Case Study](projects/edge-face-recognition.html)
+- [Detailed Case Study](https://shaik-fayaz-portfolio.vercel.app/projects/edge-face-recognition.html)
 - [GitHub Repository](https://github.com/shaikfayaz999/Privacy-Preserving-Edge-Based-Face-Recognition)
 - [Download APK](https://drive.google.com/file/d/11jCt8L35pcyfZ2fuZ9GKGd_khihNaGSo/view?usp=drive_link)
 
 ---
 
-### Project 02: ClaimLens – Explainable AI-Powered Claim Verification System
+## Project 02: ClaimLens – Explainable AI-Powered Claim Verification System
 
 **Project Type:** B.Tech Team Mini-Project  
 **Status:** Completed
 
-#### Overview
+### Overview
 
 ClaimLens is an explainable claim-verification system designed to analyze textual claims, retrieve relevant evidence from multiple sources, and provide evidence-based verdicts.
 
-#### Problem Statement
+### Problem Statement
 
 Online information may contain complex or misleading claims that cannot be reliably evaluated using a simple true-or-false classification.
 
-#### Solution
+### Solution
 
 ClaimLens decomposes complex claims into smaller verifiable assumptions, retrieves relevant evidence, assesses source reliability, and generates explainable verification results.
 
-#### Key Features
+### Key Features
 
 - Claim extraction and decomposition
 - Multi-source evidence retrieval
@@ -164,7 +182,7 @@ ClaimLens decomposes complex claims into smaller verifiable assumptions, retriev
 - Interactive investigation dashboard
 - Explainable results with supporting citations
 
-#### Implementation Workflow
+### Implementation Workflow
 
 ```text
 User Input / Article
@@ -184,7 +202,7 @@ Source Reliability Assessment
 Explainable Verification Result
 ```
 
-#### Technologies Used
+### Technologies Used
 
 - Python
 - PyTorch
@@ -195,7 +213,7 @@ Explainable Verification Result
 - Tavily API
 - Streamlit
 
-#### Results
+### Results
 
 - 266 offline tests passed
 - 6 supported claims in a documented demonstration
@@ -204,31 +222,31 @@ Explainable Verification Result
 
 These figures represent documented test and demonstration results, not an overall accuracy benchmark. Further evaluation using the FEVER dataset and real-world claims is planned.
 
-**Resources:**
+### Project Resources
 
-- [Detailed Case Study](projects/claimlens.html)
+- [Detailed Case Study](https://shaik-fayaz-portfolio.vercel.app/projects/claimlens.html)
 - [GitHub Repository](https://github.com/shaikfayaz999/CLAIM-LENS-PROJECT)
 
 ---
 
-### Project 03: Biometric-Based Attendance Management System
+## Project 03: Biometric-Based Attendance Management System
 
 **Project Type:** B.Tech Academic Project  
 **Status:** Completed
 
-#### Overview
+### Overview
 
 An Android-based application developed to automate student attendance through facial recognition while supporting offline operation and cloud synchronization.
 
-#### Problem Statement
+### Problem Statement
 
 Traditional attendance methods require manual effort and may be affected by recording errors and unreliable internet connectivity.
 
-#### Solution
+### Solution
 
 The application identifies registered students through on-device facial recognition, records attendance locally, and synchronizes data with Firebase when connectivity is restored.
 
-#### Key Features
+### Key Features
 
 - Student facial profile registration
 - On-device facial recognition
@@ -238,7 +256,7 @@ The application identifies registered students through on-device facial recognit
 - Offline local storage
 - Firebase synchronization
 
-#### Technologies Used
+### Technologies Used
 
 - Java
 - Python
@@ -249,34 +267,36 @@ The application identifies registered students through on-device facial recognit
 - SQLite
 - Firebase
 
+### Project Note
+
 This project shares its working Android build and repository with the related dissertation. However, its primary focus is academic attendance management, while the dissertation focuses on privacy-preserving edge recognition.
 
-**Resources:**
+### Project Resources
 
-- [Detailed Case Study](projects/biometric-attendance.html)
+- [Detailed Case Study](https://shaik-fayaz-portfolio.vercel.app/projects/biometric-attendance.html)
 - [GitHub Repository](https://github.com/shaikfayaz999/Privacy-Preserving-Edge-Based-Face-Recognition)
 - [Download APK](https://drive.google.com/file/d/11jCt8L35pcyfZ2fuZ9GKGd_khihNaGSo/view?usp=drive_link)
 
 ---
 
-### Project 04: University Management System
+## Project 04: University Management System
 
 **Project Type:** B.Tech Academic Project  
 **Status:** Completed
 
-#### Overview
+### Overview
 
 A role-based web application developed to simplify academic and administrative workflows within a university.
 
-#### Problem Statement
+### Problem Statement
 
 Managing attendance, timetables, student records, and academic information through disconnected systems can reduce efficiency and increase administrative effort.
 
-#### Solution
+### Solution
 
 A centralized web application with separate portals for HODs, faculty members, and students, supported by Firebase-backed real-time data management.
 
-#### Key Features
+### Key Features
 
 - Role-based user portals
 - HOD portal
@@ -287,25 +307,32 @@ A centralized web application with separate portals for HODs, faculty members, a
 - Student record management
 - Real-time database synchronization
 
-#### Technologies Used
+### Technologies Used
 
 - HTML
 - CSS
 - JavaScript
 - Firebase
 
-**Resources:**
+### Project Resources
 
-- [Detailed Case Study](projects/university-management.html)
+- [Detailed Case Study](https://shaik-fayaz-portfolio.vercel.app/projects/university-management.html)
 - [GitHub Repository](https://github.com/shaikfayaz999/University-Management-System-Web)
 - [Live Project Demo](https://utms.infinityfreeapp.com/)
 
 ---
 
-## Portfolio Technology Stack
+## 🛠️ Portfolio Technology Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 | Technology | Purpose |
-|------------|---------|
+|---|---|
 | HTML5 | Semantic website structure |
 | CSS3 | Responsive design, styling, and animations |
 | JavaScript | Navigation, filtering, and interactive features |
@@ -313,13 +340,13 @@ A centralized web application with separate portals for HODs, faculty members, a
 | Local Fonts | Inter, Space Grotesk, and DM Mono typography |
 | Git | Version control |
 | GitHub | Source code hosting |
-| GitHub Pages | Static website deployment |
+| Vercel | Public production deployment |
 
 The portfolio is built using native web technologies without requiring external JavaScript frameworks, package installations, or backend services.
 
 ---
 
-## Technical Skills
+## 💡 Technical Skills
 
 ### Programming Languages
 
@@ -376,10 +403,10 @@ The portfolio is built using native web technologies without requiring external 
 
 ---
 
-## Repository Structure
+## 📁 Repository Structure
 
 ```text
-Portfolio/
+PORTFOLIO/
 │
 ├── index.html
 ├── work.html
@@ -407,25 +434,35 @@ Portfolio/
 
 ---
 
-## Getting Started
+## ⚙️ Getting Started
 
-### Run Directly
+### Step 1: Clone the Repository
 
-1. Download or clone this repository.
-2. Navigate to the project folder.
-3. Open `index.html` in a web browser.
+```bash
+git clone https://github.com/shaikfayaz999/PORTFOLIO.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd PORTFOLIO
+```
+
+### Step 3: Run the Portfolio
+
+Open the `index.html` file directly in any modern web browser.
 
 No additional dependencies or installations are required.
 
-### Run Using a Local Server
+### Alternative: Run Using a Local Server
 
-If Python is installed, open the terminal inside the project folder and execute:
+If Python is installed, execute the following command inside the project directory:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open the following URL in your browser:
+Then open:
 
 ```text
 http://localhost:8000
@@ -433,27 +470,47 @@ http://localhost:8000
 
 ---
 
-## Deployment with GitHub Pages
+## ☁️ Deployment on Vercel
 
-This portfolio can be hosted directly using GitHub Pages without requiring a dedicated backend server.
+The portfolio is successfully deployed as a static website on Vercel.
 
-1. Upload the complete portfolio folder to a GitHub repository.
-2. Navigate to repository Settings.
-3. Select Pages.
-4. Choose Deploy from a branch.
-5. Select the `main` branch and root directory.
-6. Save and wait for deployment.
+### Production URL
 
-The portfolio will be accessible through the GitHub Pages URL generated for the repository.
+https://shaik-fayaz-portfolio.vercel.app/
 
-[Official GitHub Pages Documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+### Deployment Configuration
+
+| Configuration | Details |
+|---|---|
+| Hosting Provider | Vercel |
+| Application Type | Static Website |
+| Framework | None |
+| Build Command | Not Required |
+| Install Command | Not Required |
+| Output Directory | Repository Root |
+| HTTPS | Enabled |
+| Public Access | Enabled |
+
+### Deployment Workflow
+
+```text
+Portfolio Source Code
+        ↓
+GitHub Repository
+        ↓
+Vercel Deployment
+        ↓
+Public Portfolio Website
+```
+
+The current production version was deployed directly using the verified source files from GitHub. Future source-code changes require redeployment unless automatic GitHub integration is configured.
 
 ---
 
-## Customization and Maintenance
+## 🔧 Customization and Maintenance
 
 | File | Purpose |
-|------|---------|
+|---|---|
 | `index.html` | Personal profile, education, skills, and experience |
 | `work.html` | Project directory |
 | `projects/` | Individual project case studies |
@@ -464,7 +521,18 @@ The portfolio will be accessible through the GitHub Pages URL generated for the 
 
 ---
 
-## License and Credits
+## 🎯 Future Improvements
+
+- Add upcoming academic and personal projects
+- Update dissertation research and experimental results
+- Expand project demonstrations and technical documentation
+- Improve accessibility and website performance
+- Add new certifications and professional achievements
+- Configure automated deployment through GitHub integration
+
+---
+
+## 📄 License and Credits
 
 This repository contains my personal portfolio and documentation of my academic projects.
 
@@ -472,7 +540,7 @@ The locally hosted fonts include their respective open-source license notices in
 
 ---
 
-## Contact
+## 📬 Contact Me
 
 **Shaik Fayaz**
 
@@ -480,14 +548,23 @@ Integrated B.Tech + M.Tech
 Computer Science & Engineering (CSE IDP)  
 Jawaharlal Nehru Technological University Hyderabad
 
+- **Portfolio:** [Visit Live Website](https://shaik-fayaz-portfolio.vercel.app/)
 - **Email:** [shaikfayaz73822@gmail.com](mailto:shaikfayaz73822@gmail.com)
 - **GitHub:** [shaikfayaz999](https://github.com/shaikfayaz999)
 - **LinkedIn:** [Shaik Fayaz](https://www.linkedin.com/in/shaik-fayaz-473961257/)
 - **InterviewBit:** [View Profile](https://www.interviewbit.com/profile/don-999_483/)
 - **Resume:** [Download Resume](assets/Shaik_Fayaz_Resume.pdf)
-- **LIVE DEMO:** [WEB](https://www.interviewbit.com/profile/don-999_483/](https://shaik-fayaz-portfolio.vercel.app?_vercel_share=HlPUZ4K7EMDIrSksmibrS59UKq52Y6k9 )
+
 ---
 
-### Thank you for visiting my portfolio!
+<div align="center">
+
+### ⭐ Thank You for Visiting My Portfolio!
 
 Designed and developed to showcase my academic journey, technical skills, practical projects, and continuous learning as a Computer Science and Engineering student.
+
+**Developed by Shaik Fayaz**
+
+[🌐 Visit Live Portfolio](https://shaik-fayaz-portfolio.vercel.app/)
+
+</div>
